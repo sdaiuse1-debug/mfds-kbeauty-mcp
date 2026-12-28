@@ -1,0 +1,54 @@
+{
+  "title": "MFDS K-Beauty Compliance Query",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Brand name, Korean/English product name, manufacturer, INCI ingredient, or summary keyword.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "record_type": {
+      "title": "Record Type",
+      "type": "string",
+      "description": "Filter by MFDS record category.",
+      "enum": [
+        "all",
+        "recall",
+        "admin_disposition",
+        "functional_cosmetic"
+      ],
+      "default": "all"
+    },
+    "risk_level": {
+      "title": "Risk Level",
+      "type": "string",
+      "description": "Filter by normalized compliance risk severity.",
+      "enum": [
+        "all",
+        "HIGH",
+        "MEDIUM",
+        "LOW"
+      ],
+      "default": "all"
+    },
+    "limit": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum number of matching records to return (1-100).",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 20
+    },
+    "index_url": {
+      "title": "Static JSON Index URL",
+      "type": "string",
+      "description": "GitHub Raw JSON URL containing the daily MFDS normalized index.",
+      "editor": "textfield",
+      "default": "https://raw.githubusercontent.com/sdaiuse1-debug/mfds-kbeauty-mcp/main/data/latest_index.json"
+    }
+  },
+  "required": []
+}

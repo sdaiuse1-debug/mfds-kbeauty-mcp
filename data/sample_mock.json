@@ -1,0 +1,150 @@
+[
+  {
+    "query": "Anua Heartleaf 77% Soothing Toner Special Set",
+    "record_type": "admin_disposition",
+    "product_name_ko": "아누아 어성초 77 진정 토너 기획세트",
+    "product_name_en": "Heartleaf 77% Soothing Toner Special Set",
+    "brand_en": "Anua",
+    "manufacturer_ko": "더파운더즈",
+    "functional_claims": [],
+    "inci_ingredients": [
+      "Houttuynia Cordata Extract",
+      "Water",
+      "Glycerin",
+      "Betaine"
+    ],
+    "compliance_status": "VIOLATION",
+    "risk_level": "MEDIUM",
+    "action_summary_en": "MFDS administrative violation recorded for Anua Heartleaf 77% Soothing Toner Special Set (KR action: 해당 품목 광고업무정지 3개월). Unmapped KO ingredients: 1, 2-헥산다이올.",
+    "effective_date": "2026-12-08",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01/getDetail?disposNo=AD-2026-104",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "LANEIGE Water Bank Blue Hyaluronic Cream",
+    "record_type": "admin_disposition",
+    "product_name_ko": "라네즈 워터뱅크 블루 히알루로닉 크림",
+    "product_name_en": "Water Bank Blue Hyaluronic Cream",
+    "brand_en": "LANEIGE",
+    "manufacturer_ko": "아모레퍼시픽",
+    "functional_claims": [],
+    "inci_ingredients": [
+      "Water",
+      "Butylene Glycol",
+      "Glycerin",
+      "Squalane",
+      "Hydrolyzed Hyaluronic Acid",
+      "Ceramide NP"
+    ],
+    "compliance_status": "VIOLATION",
+    "risk_level": "MEDIUM",
+    "action_summary_en": "MFDS administrative violation recorded for LANEIGE Water Bank Blue Hyaluronic Cream (KR action: 제조업무정지 15일).",
+    "effective_date": "2026-12-14",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01/getDetail?disposNo=AD-2026-118",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+ PA++++",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "조선미녀 맑은쌀 선크림 SPF50+ PA++++",
+    "product_name_en": "Relief Sun: Rice + Probiotics SPF50+ PA++++",
+    "brand_en": "Beauty of Joseon",
+    "manufacturer_ko": "구다이글로벌",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [
+      "Water",
+      "Dibutyl Adipate",
+      "Zinc Oxide",
+      "Niacinamide",
+      "Adenosine",
+      "Oryza Sativa (Rice) Extract",
+      "Butylene Glycol"
+    ],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "MFDS functional cosmetic report verified for Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+ PA++++ (UV_PROTECTION).",
+    "effective_date": "2026-11-12",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAE01/getItemDetail?itemSeq=FC-2026-001",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "Dr.G Black Snail Tone-Up Serum",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "닥터지 블랙 스네일 톤업 세럼",
+    "product_name_en": "Black Snail Tone-Up Serum",
+    "brand_en": "Dr.G",
+    "manufacturer_ko": "고운세상코스메틱",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [
+      "Water",
+      "Niacinamide",
+      "Snail Secretion Filtrate",
+      "Adenosine",
+      "Glycerin",
+      "Panthenol"
+    ],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "MFDS functional cosmetic report verified for Dr.G Black Snail Tone-Up Serum (WHITENING, ANTI_WRINKLE).",
+    "effective_date": "2026-12-01",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAE01/getItemDetail?itemSeq=FC-2026-002",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "COSRX Cica Fit Cleansing Foam",
+    "record_type": "recall",
+    "product_name_ko": "코스알엑스 시카 핏 클렌징 폼",
+    "product_name_en": "Cica Fit Cleansing Foam",
+    "brand_en": "COSRX",
+    "manufacturer_ko": "코스알엑스",
+    "functional_claims": [],
+    "inci_ingredients": [
+      "Water",
+      "Myristic Acid",
+      "Glycerin",
+      "Potassium Hydroxide",
+      "Centella Asiatica Extract",
+      "Salicylic Acid"
+    ],
+    "compliance_status": "RECALLED",
+    "risk_level": "HIGH",
+    "action_summary_en": "MFDS recall & sales suspension issued for COSRX Cica Fit Cleansing Foam (KR reason: 사용기한 내 미생물 한도시험 부적합).",
+    "effective_date": "2026-12-18",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAI01/getDetail?recallNo=RC-2026-019",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum",
+    "record_type": "recall",
+    "product_name_ko": "토리든 다이브인 저분자 히알루론산 앰플",
+    "product_name_en": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+    "brand_en": "Torriden",
+    "manufacturer_ko": "토리든",
+    "functional_claims": [],
+    "inci_ingredients": [
+      "Water",
+      "Butylene Glycol",
+      "Sodium Hyaluronate",
+      "Panthenol",
+      "Phenoxyethanol",
+      "Allantoin"
+    ],
+    "compliance_status": "RECALLED",
+    "risk_level": "HIGH",
+    "action_summary_en": "MFDS recall & sales suspension issued for Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum (KR reason: 보존료 함량 기준 초과(페녹시에탄올)).",
+    "effective_date": "2026-12-22",
+    "source_url": "https://nedrug.mfds.go.kr/pbp/CCBAI01/getDetail?recallNo=RC-2026-022",
+    "last_verified_at": "2026-12-28T06:47:37.232515Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  }
+]

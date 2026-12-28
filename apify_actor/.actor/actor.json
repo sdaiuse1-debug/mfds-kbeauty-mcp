@@ -1,0 +1,33 @@
+{
+  "actorSpecification": 1,
+  "name": "korean-mfds-kbeauty-compliance-mcp",
+  "title": "Korean MFDS K-Beauty Compliance & Recall MCP",
+  "description": "Pre-screen K-Beauty cosmetics for Korean MFDS recalls, administrative dispositions, and functional cosmetic filings with English normalization and INCI mapping.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "MFDS Compliance Records",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "record_type",
+              "compliance_status",
+              "risk_level",
+              "brand_en",
+              "product_name_en",
+              "effective_date"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}
