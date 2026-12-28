@@ -84,11 +84,6 @@ async def main() -> None:
         if enriched:
             await Actor.push_data(enriched)
 
-        try:
-            await Actor.charge(event_name="record-returned", count=len(enriched))
-        except Exception as exc:
-            Actor.log.debug(f"Charge skipped or unavailable in local mode: {exc}")
-
 
 if __name__ == "__main__":
     asyncio.run(main())

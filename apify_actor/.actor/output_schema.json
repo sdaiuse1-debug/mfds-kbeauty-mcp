@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "MFDS K-Beauty Compliance Output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Matched Compliance Records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
