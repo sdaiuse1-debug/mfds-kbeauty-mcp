@@ -99,10 +99,10 @@
     "inci_ingredients": [],
     "compliance_status": "APPROVED",
     "risk_level": "LOW",
-    "action_summary_en": "Approved as a functional cosmetic by the MFDS on February 9, 2009.",
+    "action_summary_en": "This functional cosmetic product manufactured by Dongbang FTL Co., Ltd. was approved by the MFDS on February 9, 2009.",
     "effective_date": "2009-02-09",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
-    "last_verified_at": "2026-12-28T19:02:56.691880Z",
+    "last_verified_at": "2026-12-29T19:01:39.873399Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
