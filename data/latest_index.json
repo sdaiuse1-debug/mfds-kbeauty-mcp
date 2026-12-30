@@ -2969,6 +2969,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "고그린아우라퍼펙트웨어파운데이션",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "고그린아우라퍼펙트웨어파운데이션",
+    "product_name_en": "Go Green Aura Perfect Wear Foundation",
+    "brand_en": "Go Green",
+    "manufacturer_ko": "이스터너생명과학(주)",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved foundation with whitening and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "태신티에스스칼프샴푸",
     "record_type": "functional_cosmetic",
     "product_name_ko": "태신티에스스칼프샴푸",
@@ -3025,6 +3045,23 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "미미로린스모먼트바디워시소프트리넨",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "미미로린스모먼트바디워시소프트리넨",
+    "product_name_en": "Mimi Lorence Moment Body Wash Soft Linen",
+    "brand_en": "Mimi Lorence",
+    "manufacturer_ko": "(주)에바스코스메틱",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "(주)에바스코스메틱 미미로린스모먼트바디워시플럼글로우",
     "record_type": "functional_cosmetic",
     "product_name_ko": "미미로린스모먼트바디워시플럼글로우",
@@ -3039,6 +3076,47 @@
     "effective_date": "2026-12-28",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:15:05.538405Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "더후유브이얼티밋안티링클선",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "더후유브이얼티밋안티링클선",
+    "product_name_en": "The Whoo UV Ultimate Anti-Wrinkle Sun",
+    "brand_en": "LG Household & Health Care",
+    "manufacturer_ko": "(주)엘지생활건강",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional cosmetic for UV protection and anti-wrinkle care with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "셀린온더마시카리페어선크림",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "셀린온더마시카리페어선크림",
+    "product_name_en": "Cellin On Derma Cica Repair Sun Cream",
+    "brand_en": "Cellin",
+    "manufacturer_ko": "(주)셀트리온스킨큐어",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved sun cream with UV protection, whitening, and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -3389,6 +3467,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "청미정알로에마스크팩",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "청미정알로에마스크팩",
+    "product_name_en": "Cheongmijeong Aloe Mask Pack",
+    "brand_en": "Cheongmijeong",
+    "manufacturer_ko": "(주)이엔에스코리아",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved sheet mask with whitening and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "프로랑스콜라겐하이드로겔마스크",
     "record_type": "functional_cosmetic",
     "product_name_ko": "프로랑스콜라겐하이드로겔마스크",
@@ -3567,6 +3665,25 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "키엘레나듀얼리페어립밤",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "키엘레나듀얼리페어립밤",
+    "product_name_en": "Kielena Dual Repair Lip Balm",
+    "brand_en": "Kielena",
+    "manufacturer_ko": "(주)유한양행",
+    "functional_claims": [
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional lip balm with anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "Panthenol Barrier Cream Recipe",
     "record_type": "functional_cosmetic",
     "product_name_ko": "판테놀장벽크림",
@@ -3601,6 +3718,26 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:10:12.633802Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "아름다운나라멜라엑스모이스처라이징마스크 주식회사아름다운나라화장품",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "아름다운나라멜라엑스모이스처라이징마스크",
+    "product_name_en": "Areumdaun Nara Mela-X Moisturizing Mask",
+    "brand_en": "Areumdaun Nara",
+    "manufacturer_ko": "주식회사아름다운나라화장품",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle mask by Areumdaun Nara Cosmetics with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -3641,6 +3778,25 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "엘디퀸퍼펙트콜라겐선크림",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "엘디퀸퍼펙트콜라겐선크림",
+    "product_name_en": "LD Queen Perfect Collagen Sun Cream",
+    "brand_en": "Damiin",
+    "manufacturer_ko": "다미인",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional cosmetic for UV protection with low compliance risk as of December 28, 2026.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "피치디벨로퍼산화제6퍼센트 (주)라샘코스메틱",
     "record_type": "functional_cosmetic",
     "product_name_ko": "피치디벨로퍼산화제6퍼센트",
@@ -3655,6 +3811,27 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:10:12.633802Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "티지도미나스플럼핑세럼커버쿠션23호뉴트럴베이지",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "티지도미나스플럼핑세럼커버쿠션23호뉴트럴베이지",
+    "product_name_en": "TG Dominas Plumping Serum Cover Cushion No. 23 Neutral Beige",
+    "brand_en": "Tai Guk Pharmaceutical",
+    "manufacturer_ko": "태극제약(주)",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved triple-functional cushion for UV protection, whitening, and anti-wrinkle with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -3718,6 +3895,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "테라젠피디알엔토탈리뉴필링패드",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "테라젠피디알엔토탈리뉴필링패드",
+    "product_name_en": "Theragen PDRN Total Renew Peeling Pad",
+    "brand_en": "Colorcode",
+    "manufacturer_ko": "(주)칼라코드",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional cosmetic for whitening and anti-wrinkle care with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "오르제나포어리파닝펩타이드앰플",
     "record_type": "functional_cosmetic",
     "product_name_ko": "오르제나포어리파닝펩타이드앰플",
@@ -3738,6 +3935,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "마데카21액티브히알루론산0.2퍼센트모이스처베리어겔링마스크 동국제약주식회사",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "마데카21액티브히알루론산0.2퍼센트모이스처베리어겔링마스크",
+    "product_name_en": "Madeca21 Active Hyaluronic Acid 0.2% Moisture Barrier Gelling Mask",
+    "brand_en": "Madeca21",
+    "manufacturer_ko": "동국제약주식회사",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle mask by Dongkook Pharmaceutical with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "주식회사에스엠코스 웰라프로페셔널스일루미나컬러네모필라10",
     "record_type": "functional_cosmetic",
     "product_name_ko": "웰라프로페셔널스일루미나컬러네모필라10",
@@ -3752,6 +3969,23 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:15:05.538405Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "웰라프로페셔널스일루미나컬러네모필라12",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "웰라프로페셔널스일루미나컬러네모필라12",
+    "product_name_en": "Wella Professionals Illumina Color Nemophila 12",
+    "brand_en": "Wella Professionals",
+    "manufacturer_ko": "주식회사에스엠코스",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved hair color record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-29",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -3911,6 +4145,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "아르모사슈퍼스테이업투24아워스파운데이션",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "아르모사슈퍼스테이업투24아워스파운데이션",
+    "product_name_en": "Armosa Super Stay Up To 24 Hour Foundation",
+    "brand_en": "Cocoslab",
+    "manufacturer_ko": "(주)코코스랩",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional foundation for whitening and anti-wrinkle claims with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "제이엠솔루션꿀광로얄레드프로폴리스마스크블랙",
     "record_type": "functional_cosmetic",
     "product_name_ko": "제이엠솔루션꿀광로얄레드프로폴리스마스크블랙",
@@ -3927,6 +4181,65 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:10:37.120282Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "반클레오로즈블라썸바운스크림 (주)비씨이노텍",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "반클레오로즈블라썸바운스크림",
+    "product_name_en": "VanCleo Rose Blossom Bounce Cream",
+    "brand_en": "VanCleo",
+    "manufacturer_ko": "(주)비씨이노텍",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle cream by BC Innotech with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "반클레오로즈블라썸프라이밍에센스",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "반클레오로즈블라썸프라이밍에센스",
+    "product_name_en": "Van Cleo Rose Blossom Priming Essence",
+    "brand_en": "BC Innotech",
+    "manufacturer_ko": "(주)비씨이노텍",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional cosmetic for whitening and anti-wrinkle claims with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "반클레오에어터치유브이쉴드 (주)비씨이노텍",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "반클레오에어터치유브이쉴드",
+    "product_name_en": "VanCleo Air Touch UV Shield",
+    "brand_en": "VanCleo",
+    "manufacturer_ko": "(주)비씨이노텍",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved UV-protection cosmetic by BC Innotech with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4011,6 +4324,26 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "버드데이트코렉팅멀티세럼베이스SPF30PA++비디01라이트",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "버드데이트코렉팅멀티세럼베이스SPF30PA++비디01라이트",
+    "product_name_en": "Bird Date Correcting Multi Serum Base SPF30 PA++ BD01 Light",
+    "brand_en": "Bird Date",
+    "manufacturer_ko": "(주)버드데이트",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved serum base with UV protection and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "(주)버드데이트 버드데이트코렉팅멀티세럼베이스SPF30PA++비디02로즈",
     "record_type": "functional_cosmetic",
     "product_name_ko": "버드데이트코렉팅멀티세럼베이스SPF30PA++비디02로즈",
@@ -4028,6 +4361,26 @@
     "effective_date": "2026-12-28",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:15:05.538405Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "로로스키니콜라겐마스크팩골드아이패치",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "로로스키니콜라겐마스크팩골드아이패치",
+    "product_name_en": "Loroskinny Collagen Mask Pack Gold Eye Patch",
+    "brand_en": "Loroskinny",
+    "manufacturer_ko": "주식회사로로스키니",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional cosmetic for whitening and anti-wrinkle care with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4130,6 +4483,25 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "달바워터풀나이아신아마이드5퍼센트톤업선크림핑크 주식회사달바글로벌",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "달바워터풀나이아신아마이드5퍼센트톤업선크림핑크",
+    "product_name_en": "d'Alba Waterful Niacinamide 5% Tone-Up Sun Cream Pink",
+    "brand_en": "d'Alba",
+    "manufacturer_ko": "주식회사달바글로벌",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved UV-protection tone-up sunscreen by d'Alba Global with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "달바기미케어핑크다이아커버크림",
     "record_type": "functional_cosmetic",
     "product_name_ko": "달바기미케어핑크다이아커버크림",
@@ -4146,6 +4518,26 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:09:46.949999Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "비밸런스사철쑥라떼토너부스터 주식회사빌리바이브",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "비밸런스사철쑥라떼토너부스터",
+    "product_name_en": "Be Balance Artemisia Capillaris Latte Toner Booster",
+    "brand_en": "Be Balance",
+    "manufacturer_ko": "주식회사빌리바이브",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle toner booster by Billyvive with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4264,6 +4656,23 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "티에스어성초샴푸 주식회사티에스트릴리온",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "티에스어성초샴푸",
+    "product_name_en": "TS Houttuynia Cordata Shampoo",
+    "brand_en": "TS",
+    "manufacturer_ko": "주식회사티에스트릴리온",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional shampoo by TS Trillion with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "Lacidem Skin Siv Post Calm Rebalance Ampoule Skin Hill Science",
     "record_type": "functional_cosmetic",
     "product_name_ko": "라시뎀스킨시브포스트캄리밸런스앰플",
@@ -4301,6 +4710,65 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:09:46.949999Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "피토버플러스매끈모공에센스 주식회사에스지메디코스",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "피토버플러스매끈모공에센스",
+    "product_name_en": "Phytover Plus Smooth Pore Essence",
+    "brand_en": "Phytover",
+    "manufacturer_ko": "주식회사에스지메디코스",
+    "functional_claims": [
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved anti-wrinkle pore essence by SG Medicos with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "파넬시카마누베리어부스트세럼 주식회사일레븐코퍼레이션",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "파넬시카마누베리어부스트세럼",
+    "product_name_en": "Fraijour Cica Manu Barrier Boost Serum",
+    "brand_en": "Fraijour",
+    "manufacturer_ko": "주식회사일레븐코퍼레이션",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle boost serum by Eleven Corporation with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "파넬시카마누베리어세럼미스트 주식회사일레븐코퍼레이션",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "파넬시카마누베리어세럼미스트",
+    "product_name_en": "Fraijour Cica Manu Barrier Serum Mist",
+    "brand_en": "Fraijour",
+    "manufacturer_ko": "주식회사일레븐코퍼레이션",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle serum mist by Eleven Corporation with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4578,6 +5046,44 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "테이지나이아신아마이드비타젤리선세럼",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "테이지나이아신아마이드비타젤리선세럼",
+    "product_name_en": "Tage Niacinamide Vita Jelly Sun Serum",
+    "brand_en": "Tage",
+    "manufacturer_ko": "주식회사팀모먼트",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved sun serum with UV protection claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "나노레티놀스킨부스터앰플 주식회사기베스트",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "나노레티놀스킨부스터앰플",
+    "product_name_en": "Nano Retinol Skin Booster Ampoule",
+    "brand_en": "Nano Retinol",
+    "manufacturer_ko": "주식회사기베스트",
+    "functional_claims": [
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved anti-wrinkle ampoule by Gibest with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "브에노포액티브클리어래디언스크림",
     "record_type": "functional_cosmetic",
     "product_name_ko": "브에노포액티브클리어래디언스크림",
@@ -4614,6 +5120,25 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:11:29.128595Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "리덴스톤앤스팟톤업선크림",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "리덴스톤앤스팟톤업선크림",
+    "product_name_en": "Reden Stone & Spot Tone-Up Sun Cream",
+    "brand_en": "Reden",
+    "manufacturer_ko": "주식회사에프앤엘코퍼레이션",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved tone-up sun cream with UV protection claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4698,6 +5223,43 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "키키글로우사과롱제비티멜트파이버미스트 키키글로우",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "키키글로우사과롱제비티멜트파이버미스트",
+    "product_name_en": "Kiki Glow Apple Longevity Melt Fiber Mist",
+    "brand_en": "Kiki Glow",
+    "manufacturer_ko": "키키글로우",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle mist by Kiki Glow with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "투디디알브러쉬스칼프앰플",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "투디디알브러쉬스칼프앰플",
+    "product_name_en": "2DDR Brush Scalp Ampoule",
+    "brand_en": "Raon Pharma",
+    "manufacturer_ko": "(주)라온파마",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional cosmetic record with no listed functional claims and low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "투디디알샴푸",
     "record_type": "functional_cosmetic",
     "product_name_ko": "투디디알샴푸",
@@ -4754,6 +5316,25 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "트루션멜라쉴드선크림",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "트루션멜라쉴드선크림",
+    "product_name_en": "Trution Mela Shield Sun Cream",
+    "brand_en": "Trution",
+    "manufacturer_ko": "주식회사세이지그로우",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved sun cream with UV protection claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "주식회사뷰릭스 니즈낫01블랙바하-피에이치밸런스모공클렌저",
     "record_type": "functional_cosmetic",
     "product_name_ko": "니즈낫01블랙바하-피에이치밸런스모공클렌저",
@@ -4805,6 +5386,193 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:10:37.120282Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세그로우모모안티로스트리트먼트",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세그로우모모안티로스트리트먼트",
+    "product_name_en": "Egosse Grow Momo Anti-Loss Treatment",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved hair treatment record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세그로우모모안티로스헤어토닉",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세그로우모모안티로스헤어토닉",
+    "product_name_en": "Egosse Grow Momo Anti-Loss Hair Tonic",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved hair tonic record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세리페어모모안티로스샴푸 주식회사베이직스퀘어",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세리페어모모안티로스샴푸",
+    "product_name_en": "Egose Repair Momo Anti-Loss Shampoo",
+    "brand_en": "Egose",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional hair-loss shampoo by Basic Square with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세볼륨모모안티로스샴푸 주식회사베이직스퀘어",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세볼륨모모안티로스샴푸",
+    "product_name_en": "Egose Volume Momo Anti-Loss Shampoo",
+    "brand_en": "Egose",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional hair-loss shampoo by Basic Square with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세아카이브바디워시레인머스크",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세아카이브바디워시레인머스크",
+    "product_name_en": "Egosse Archive Body Wash Rain Musk",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세아카이브바디워시메이프리지아",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세아카이브바디워시메이프리지아",
+    "product_name_en": "Egosse Archive Body Wash May Freesia",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세아카이브바디워시미드나잇라이브러리",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세아카이브바디워시미드나잇라이브러리",
+    "product_name_en": "Egosse Archive Body Wash Midnight Library",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세아카이브바디워시코지임브레이스",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세아카이브바디워시코지임브레이스",
+    "product_name_en": "Egosse Archive Body Wash Cozy Embrace",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세아카이브바디워시화이트코튼",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세아카이브바디워시화이트코튼",
+    "product_name_en": "Egosse Archive Body Wash White Cotton",
+    "brand_en": "Egosse",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved body wash record with no functional claims listed; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세클린모모안티로스비듬컨트롤샴푸 주식회사베이직스퀘어",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세클린모모안티로스비듬컨트롤샴푸",
+    "product_name_en": "Egose Clean Momo Anti-Loss Dandruff Control Shampoo",
+    "brand_en": "Egose",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional anti-loss and dandruff-control shampoo by Basic Square with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "이고세프레시모모안티로스샴푸 주식회사베이직스퀘어",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "이고세프레시모모안티로스샴푸",
+    "product_name_en": "Egose Fresh Momo Anti-Loss Shampoo",
+    "brand_en": "Egose",
+    "manufacturer_ko": "주식회사베이직스퀘어",
+    "functional_claims": [],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional hair-loss shampoo by Basic Square with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4932,6 +5700,27 @@
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
+    "query": "썸머홀릭울트라스포츠톤업선쿠션",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "썸머홀릭울트라스포츠톤업선쿠션",
+    "product_name_en": "Summerholic Ultra Sports Tone-Up Sun Cushion",
+    "brand_en": "Summerholic",
+    "manufacturer_ko": "주식회사썸머유니버스",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved sun cushion with UV protection, whitening, and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
     "query": "페어브레스리젠컴플렉스앰플 원트릴리온주식회사",
     "record_type": "functional_cosmetic",
     "product_name_ko": "페어브레스리젠컴플렉스앰플",
@@ -4949,6 +5738,65 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:10:12.633802Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "셀페리엔에이디카페인리바이빙선세럼",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "셀페리엔에이디카페인리바이빙선세럼",
+    "product_name_en": "Cellperien AD Caffeine Reviving Sun Serum",
+    "brand_en": "SMD Beauty",
+    "manufacturer_ko": "주식회사에쓰엠디뷰티",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved functional cosmetic for UV protection with low compliance risk as of December 28, 2026.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "리유파이토신루미너스펄 주식회사리숲컴퍼니",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "리유파이토신루미너스펄",
+    "product_name_en": "Re:u Phytocin Luminous Pearl",
+    "brand_en": "Re:u",
+    "manufacturer_ko": "주식회사리숲컴퍼니",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional whitening and anti-wrinkle product by Lisup Company with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "리유파이토신핑크베일",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "리유파이토신핑크베일",
+    "product_name_en": "ReU Phytocin Pink Veil",
+    "brand_en": "Lisup Company",
+    "manufacturer_ko": "주식회사리숲컴퍼니",
+    "functional_claims": [
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved dual-functional cosmetic for whitening and anti-wrinkle care with low compliance risk.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:03:17.000192Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -4985,6 +5833,84 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:15:05.538405Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "뷰바이브트라넥삼산블루글로우잡티세럼",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "뷰바이브트라넥삼산블루글로우잡티세럼",
+    "product_name_en": "Viewvibe Tranexamic Acid Blue Glow Blemish Serum",
+    "brand_en": "Viewvibe",
+    "manufacturer_ko": "주식회사 식스트레이드",
+    "functional_claims": [
+      "WHITENING"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved blemish serum with whitening claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "서래움진생보타리브리스토어링크림 주식회사서래바이오사이언스",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "서래움진생보타리브리스토어링크림",
+    "product_name_en": "Seoraeum Ginseng Botary V Restore Cream",
+    "brand_en": "Seoraeum",
+    "manufacturer_ko": "주식회사서래바이오사이언스",
+    "functional_claims": [
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved anti-wrinkle functional cosmetic by Seorae Bioscience with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "서래움진생보타리브리질리언스세럼 주식회사서래바이오사이언스",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "서래움진생보타리브리질리언스세럼",
+    "product_name_en": "Seoraeum Ginseng Botary V Resilience Serum",
+    "brand_en": "Seoraeum",
+    "manufacturer_ko": "주식회사서래바이오사이언스",
+    "functional_claims": [
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved anti-wrinkle functional cosmetic by Seorae Bioscience with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "미네랄유브이디펜스세럼",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "미네랄유브이디펜스세럼",
+    "product_name_en": "Mineral UV Defense Serum",
+    "brand_en": "Samlyn Beauty",
+    "manufacturer_ko": "샘린뷰티주식회사",
+    "functional_claims": [
+      "UV_PROTECTION",
+      "WHITENING",
+      "ANTI_WRINKLE"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved serum with UV protection, whitening, and anti-wrinkle claims; no compliance actions required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:01:56.515836Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
@@ -5261,6 +6187,25 @@
     "effective_date": "2026-12-29",
     "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
     "last_verified_at": "2026-12-30T02:11:03.019752Z",
+    "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
+  },
+  {
+    "query": "노노트선핸드버터 허스트중앙유한회사",
+    "record_type": "functional_cosmetic",
+    "product_name_ko": "노노트선핸드버터",
+    "product_name_en": "Nonote Sun Hand Butter",
+    "brand_en": "Nonote",
+    "manufacturer_ko": "허스트중앙유한회사",
+    "functional_claims": [
+      "UV_PROTECTION"
+    ],
+    "inci_ingredients": [],
+    "compliance_status": "APPROVED",
+    "risk_level": "LOW",
+    "action_summary_en": "Approved UV-protection hand butter by Hearst Joongang with no regulatory action required.",
+    "effective_date": "2026-12-28",
+    "source_url": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01/getRptPrdlstInq01",
+    "last_verified_at": "2026-12-30T19:02:42.789400Z",
     "disclaimer": "Public Korean MFDS data translated for informational/pre-screening purposes only; not official legal or FDA regulatory advice."
   },
   {
