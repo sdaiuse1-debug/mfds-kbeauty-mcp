@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import math
 import os
 import re
 from typing import Any
@@ -40,7 +41,7 @@ class MFDSFetcher:
         self,
         service_key: str | None = None,
         mock: bool = True,
-        timeout: float = 20.0,
+        timeout: float = 45.0,
     ) -> None:
         env_key = (
             os.getenv("MFDS_API_KEY_DECODING")
@@ -76,14 +77,105 @@ class MFDSFetcher:
 
             remaining = max(0, num_of_rows - len(records))
             if remaining > 0:
-                func_items = self._fetch_endpoint(
+                func_items = self._fetch_latest_functional_cosmetics(
                     client=client,
                     url=DATA_GO_KR_ENDPOINTS[RecordType.FUNCTIONAL_COSMETIC],
-                    record_type=RecordType.FUNCTIONAL_COSMETIC,
-                    num_of_rows=remaining,
-                    page_no=page_no,
+                    limit=remaining,
                 )
                 records.extend(func_items)
+        return records
+
+    def _extract_items(self, data: dict[str, Any]) -> list[dict[str, Any]]:
+        body = (data.get("body") if isinstance(data, dict) else None) or (
+            data.get("response", {}).get("body", {}) if isinstance(data, dict) else {}
+        )
+        items = body.get("items") or []
+        if isinstance(items, dict):
+            items = items.get("item") or []
+        if isinstance(items, dict):
+            items = [items]
+        return items if isinstance(items, list) else []
+
+    def _extract_total_count(self, data: dict[str, Any]) -> int:
+        body = (data.get("body") if isinstance(data, dict) else None) or (
+            data.get("response", {}).get("body", {}) if isinstance(data, dict) else {}
+        )
+        try:
+            return int(body.get("totalCount") or 0)
+        except (TypeError, ValueError):
+            return 0
+
+    def _fetch_latest_functional_cosmetics(
+        self, client: httpx.Client, url: str, limit: int
+    ) -> list[RawRecord]:
+        """기능성화장품 보고품목을 마지막 페이지부터 역순으로 수집해 최신순을 유지."""
+        if limit <= 0:
+            return []
+
+        resp = client.get(
+            url,
+            params={
+                "serviceKey": self.service_key,
+                "pageNo": "1",
+                "numOfRows": "1",
+                "type": "json",
+            },
+        )
+        resp.raise_for_status()
+        total_count = self._extract_total_count(resp.json())
+        if total_count <= 0:
+            return []
+
+        page_size = 100
+        last_page = math.ceil(total_count / page_size)
+        record_type = RecordType.FUNCTIONAL_COSMETIC
+        records: list[RawRecord] = []
+        seen_keys: set[str] = set()
+
+        for page in range(last_page, 0, -1):
+            if len(records) >= limit:
+                break
+
+            page_resp = client.get(
+                url,
+                params={
+                    "serviceKey": self.service_key,
+                    "pageNo": str(page),
+                    "numOfRows": str(page_size),
+                    "type": "json",
+                },
+            )
+            page_resp.raise_for_status()
+            items = self._extract_items(page_resp.json())
+            if not items:
+                continue
+
+            for idx, item in enumerate(reversed(items), start=1):
+                parts = [
+                    str(item.get("ENTP_SEQ") or item.get("BIZRNO") or ""),
+                    str(item.get("REPORT_DATE") or ""),
+                    str(item.get("ITEM_NAME") or idx),
+                ]
+                external_id = "_".join(p for p in parts if p)
+                record_key = build_record_key(record_type, external_id)
+                if record_key in seen_keys:
+                    continue
+                seen_keys.add(record_key)
+
+                records.append(
+                    RawRecord(
+                        record_key=record_key,
+                        source_name="data_go_kr",
+                        record_type=record_type,
+                        external_id=external_id,
+                        payload_hash=compute_payload_hash(item),
+                        raw_payload=item,
+                        source_url=url,
+                    )
+                )
+                if len(records) >= limit:
+                    break
+
         return records
 
     def fetch_ingredients_sample(
@@ -104,13 +196,7 @@ class MFDSFetcher:
             )
             resp.raise_for_status()
             data = resp.json()
-        body = data.get("body") or data.get("response", {}).get("body", {})
-        items = body.get("items") or []
-        if isinstance(items, dict):
-            items = items.get("item") or []
-        if isinstance(items, dict):
-            items = [items]
-        return items
+        return self._extract_items(data)
 
     def _fetch_endpoint(
         self,
@@ -130,12 +216,7 @@ class MFDSFetcher:
         resp.raise_for_status()
         data = resp.json()
 
-        body = data.get("body") or data.get("response", {}).get("body", {})
-        items = body.get("items") or []
-        if isinstance(items, dict):
-            items = items.get("item") or []
-        if isinstance(items, dict):
-            items = [items]
+        items = self._extract_items(data)
 
         records: list[RawRecord] = []
         for idx, item in enumerate(items, start=1):
